@@ -1,1 +1,1 @@
-"console.log('Sistema Iniciado');" 
+"console.log('Sistema Rodando com Sucesso!');" 
